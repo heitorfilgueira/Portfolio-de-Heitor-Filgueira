@@ -51,22 +51,36 @@
                     <h3>CofreSeguro</h3>
                     <p>Um gerenciador de senhas que cria, salva e personaliza senhas para o usuário.</p>
                     <p class="tecnologias">Python</p>
-                    <div class="detalhes"><div><p>https://github.com/GabrielCaladow/CofreSeguro</p></div></div>
+                    <span id="fp">https://github.com/GabrielCaladow/CofreSeguro</span></li>
                 </article>
-                <article class="projeto">
-                    <h3>Riobeirinhos</h3>
-                    <p>Um totem que analisa por meio de sensores se a água está poluída para auxiliar as populações ribeirinhas.</p>
-                    <p class="tecnologias">JavaScript</p>
-                </article>
-                <article class="projeto">
-                    <h3>Estagiário de feiticeiro</h3>
-                    <p>Um jogo curto cheio de puzzles feito na plataforma Bitsy Tuxedo.</p>
-                    <p class="tecnologias">Bitsy Tuxedo</p>
-                    <figure class="foto" >   
-                        <img src="capa.png">
-                        <img src="jogo.png">
-                    </figure> 
-                </article>
+            </div>
+            <article class="projeto">
+                <h3>Estagiário de Feiticeiro</h3>
+                <p>Um jogo em pixel art ambientado numa torre de feiticeiro, com labirinto de bibliotecas, tochas e muito café mágico.</p>
+                <p class="tecnologias">Bitsy Tuxedo</p>
+                <div class="galeria">
+                    <button type="button" class="miniatura" data-grande="capa.png" data-legenda="Estagiário de Feiticeiro: tela de capa">
+                    <img src="capa.png" alt="Capa do jogo Estagiário de Feiticeiro, com uma caneca de café mágica, um feiticeiro e um aprendiz" loading="lazy">
+                    <span>Capa</span>
+                    </button>
+                    <button type="button" class="miniatura" data-grande="jogo.png" data-legenda="Estagiário de Feiticeiro: labirinto da biblioteca">
+                    <img src="jogo.png" alt="Tela do jogo mostrando o personagem num labirinto de estantes de livros" loading="lazy">
+                    <span>Labirinto</span>
+                    </button>
+                    <span id="jogo">https://lucasfalkk.itch.i
+                        o/estagirio-de-feiticeiro</span></li>
+            </article>
+            </div>
+            <article class="projeto">
+                <h3>RIObeirinhos</h3>
+                <p>Monitoramento da qualidade da água do Rio Capibaribe com Arduino Uno, sensores de pH, temperatura, turbidez e TDS, e display LCD.</p>
+                <p class="tecnologias">Arduino, sensores, eletrônica</p>
+                <div class="galeria">
+                    <button type="button" class="miniatura largo" data-grande="riobeirinhos.jpeg" data-legenda="RIObeirinhos: estrutura, componentes e dimensões">
+                        <img src="riobeirinhos.jpeg" alt="Protótipo RIObeirinhos com estrutura de alumínio, caixa eletrônica, sensores e reservatório de água" loading="lazy">
+                        <span>Protótipo</span>
+                    </button>
+            </article>
             </div>
         </section>
 
@@ -78,18 +92,18 @@
                     <li><button type="button" class="chip" data-emoji="⚽">Esportes</button></li>
                     <li><button type="button" class="chip" data-emoji="🎬">Filmes e séries</button></li>
                 </ul>
-                <p>Adoro jogar Red Dead Recemption 2 e Gta 6. Meus esportes favoritos são futebol e MMA. Meus filme favorito é The Goodfellas e a minha série favorita é The Office.</p>
+                <p>Adoro jogar Red Dead Recemption 2 e Gta 6. Meus esportes favoritos são futebol e MMA. Meus filme favorito é Goodfellas e a minha série favorita é The Office.</p>
             </div>
         </section>
 
         <section class="bloco" id="habilidades">
             <h2>Minhas habilidades</h2>
             <div class="conteudo">
-                <div class="habilidade"><span>HTML e CSS</span><div class="barra"><div class="nivel" data-nivel="75"></div></div></div>
-                <div class="habilidade"><span>JavaScript</span><div class="barra"><div class="nivel" data-nivel="60"></div></div></div>
-                <div class="habilidade"><span>Python</span><div class="barra"><div class="nivel" data-nivel="70"></div></div></div>
-                <div class="habilidade"><span>Git e GitHub</span><div class="barra"><div class="nivel" data-nivel="55"></div></div></div>
-                <div class="habilidade"><span>Trabalho em equipe</span><div class="barra"><div class="nivel" data-nivel="85"></div></div></div>
+                <div class="habilidade"><span>HTML e CSS</span>
+                <div class="habilidade"><span>JavaScript</span>
+                <div class="habilidade"><span>Python</span>
+                <div class="habilidade"><span>Git e GitHub</span>
+                <div class="habilidade"><span>Trabalho em equipe</span>
             </div>
         </section>
 
@@ -108,6 +122,13 @@
 
     <footer class="rodape"><p>Heitor Filgueira Lins de Oliveira</p></footer>
     <button class="topo-voltar" type="button" aria-label="Voltar ao topo">↑</button>
+    <div class="lightbox" hidden>
+    <figure>
+        <img src="" alt="">
+        <figcaption></figcaption>
+    </figure>
+    <button type="button" class="lightbox-fechar" aria-label="Fechar imagem">x</button>
+    </div>
     <div class="aviso" role="status" aria-live="polite"></div>
     <script src="efeitos.js"></script>
 </body>

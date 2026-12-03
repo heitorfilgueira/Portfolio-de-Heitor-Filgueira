@@ -23,31 +23,6 @@ document.addEventListener("click", (e) => {
     onda.addEventListener("animationend", () => onda.remove());
 });
 
-function confete(x, y) {
-    if (reduzir) return;
-    const cores = ["#c1121f", "#14213d", "#ff8a5c", "#ffc94d", "#4cc9f0"];
-    for (let i = 0; i < 40; i++) {
-        const c = document.createElement("span");
-        c.className = "confete";
-        const ang = Math.random() * Math.PI * 2, dist = 80 + Math.random() * 180;
-        c.style.left = x + "px"; c.style.top = y + "px";
-        c.style.background = cores[i % cores.length];
-        c.style.setProperty("--dx", Math.cos(ang) * dist + "px");
-        c.style.setProperty("--dy", Math.sin(ang) * dist + 120 + "px");
-        c.style.setProperty("--giro", Math.random() * 720 + "deg");
-        document.body.appendChild(c);
-        setTimeout(() => c.remove(), 1500);
-    }
-}
-const btnConfete = $("#confete");
-if (btnConfete) btnConfete.addEventListener("click", (e) => { confete(e.clientX, e.clientY); avisar("Parabéns, você clicou! 🎉"); });
-
-const foto = $(".foto");
-if (foto) foto.addEventListener("click", (e) => {
-    foto.classList.remove("pulo"); void foto.offsetWidth; foto.classList.add("pulo");
-    confete(e.clientX, e.clientY);
-});
-
 const digit = $(".digitando");
 if (digit) {
     const textos = JSON.parse(digit.dataset.textos);
@@ -70,7 +45,6 @@ $$("[data-rolar]").forEach((b) => b.addEventListener("click", () => {
     if (alvo) alvo.scrollIntoView({ behavior: reduzir ? "auto" : "smooth" });
 }));
 
-/* 5) Cartões de projeto que abrem */
 $$("[data-detalhes]").forEach((b) => b.addEventListener("click", () => {
     const cartao = b.closest(".projeto");
     const aberto = cartao.classList.toggle("aberto");
@@ -113,14 +87,6 @@ if (btnTema) btnTema.addEventListener("click", () => {
     try { localStorage.setItem("tema", raiz.dataset.tema); } catch (e) {}
     btnTema.classList.remove("girando"); void btnTema.offsetWidth; btnTema.classList.add("girando");
     avisar(escuro ? "Modo escuro ligado 🌙" : "Modo claro ligado ☀️");
-});
-
-/* 9) Copiar e-mail (página extra) */
-const copiar = $("#copiar");
-if (copiar) copiar.addEventListener("click", async () => {
-    const email = $("#email").textContent;
-    try { await navigator.clipboard.writeText(email); avisar("E-mail copiado! ✉️"); }
-    catch (e) { avisar("Não foi possível copiar. Selecione e copie manualmente."); }
 });
 
 const barraProg = $(".progresso"), voltar = $(".topo-voltar");
