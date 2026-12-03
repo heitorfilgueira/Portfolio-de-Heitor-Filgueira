@@ -139,3 +139,19 @@ if (secoes.length && "IntersectionObserver" in window) {
     }), { rootMargin: "-40% 0px -55% 0px" });
     secoes.forEach((s) => marc.observe(s));
 }
+
+const caixa = $(".lightbox");
+if (caixa) {
+    const img = $("img", caixa), legenda = $("figcaption", caixa);
+    const fechar = () => { caixa.hidden = true; document.body.style.overflow = ""; };
+    $$(".miniatura").forEach((m) => m.addEventListener("click", () => {
+        img.src = m.dataset.grande;
+        img.alt = $("img", m).alt;
+        legenda.textContent = m.dataset.legenda;
+        caixa.hidden = false;
+        document.body.style.overflow = "hidden";
+        $(".lightbox-fechar", caixa).focus();
+    }));
+    caixa.addEventListener("click", (e) => { if (e.target !== img) fechar(); });
+    addEventListener("keydown", (e) => { if (e.key === "Escape" && !caixa.hidden) fechar(); });
+}
